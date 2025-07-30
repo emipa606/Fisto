@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: drill -->
+  <Drill.label>drill</Drill.label>
+  <!-- EN: arm -->
+  <ProtectronArm.label>arm</ProtectronArm.label>
+  <!-- EN: artificial brain -->
+  <ProtectronArtificialBrain.label>artificial brain</ProtectronArtificialBrain.label>
+  <!-- EN: finger -->
+  <ProtectronFinger.label>finger</ProtectronFinger.label>
+  <!-- EN: fluid reprocessor -->
+  <ProtectronFluidReprocessor.label>fluid reprocessor</ProtectronFluidReprocessor.label>
+  <!-- EN: foot -->
+  <ProtectronFoot.label>foot</ProtectronFoot.label>
+  <!-- EN: hand -->
+  <ProtectronHand.label>hand</ProtectronHand.label>
+  <!-- EN: protectron head -->
+  <ProtectronHead.label>protectron head</ProtectronHead.label>
+  <!-- EN: sound sensor -->
+  <ProtectronHearingSensor.label>sound sensor</ProtectronHearingSensor.label>
+  <!-- EN: leg -->
+  <ProtectronLeg.label>leg</ProtectronLeg.label>
+  <!-- EN: neck -->
+  <ProtectronNeck.label>neck</ProtectronNeck.label>
+  <!-- EN: protectron reactor -->
+  <ProtectronReactor.label>protectron reactor</ProtectronReactor.label>
+  <!-- EN: shoulder -->
+  <ProtectronShoulder.label>shoulder</ProtectronShoulder.label>
+  <!-- EN: visual sensor -->
+  <ProtectronSightSensor.label>visual sensor</ProtectronSightSensor.label>
+  <!-- EN: chemical analyzer -->
+  <ProtectronSmellSensor.label>chemical analyzer</ProtectronSmellSensor.label>
+  <!-- EN: thorax -->
+  <ProtectronThorax.label>thorax</ProtectronThorax.label>
+</LanguageData>

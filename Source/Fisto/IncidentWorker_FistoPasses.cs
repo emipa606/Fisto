@@ -11,14 +11,14 @@ public class IncidentWorker_FistoPasses : IncidentWorker
         var map = (Map)parms.target;
         return !map.gameConditionManager.ConditionIsActive(GameConditionDefOf.ToxicFallout) &&
                map.mapTemperature.SeasonAndOutdoorTemperatureAcceptableFor(ThingDefOf.Fisto) &&
-               TryFindEntryCell(map, out _);
+               tryFindEntryCell(map, out _);
     }
 
     protected override bool TryExecuteWorker(IncidentParms parms)
     {
         var map = (Map)parms.target;
         bool result;
-        if (!TryFindEntryCell(map, out var intVec))
+        if (!tryFindEntryCell(map, out var intVec))
         {
             result = false;
         }
@@ -58,7 +58,7 @@ public class IncidentWorker_FistoPasses : IncidentWorker
         return result;
     }
 
-    private bool TryFindEntryCell(Map map, out IntVec3 cell)
+    private static bool tryFindEntryCell(Map map, out IntVec3 cell)
     {
         return RCellFinder.TryFindRandomPawnEntryCell(out cell, map, CellFinder.EdgeRoadChance_Animal + 0.2f);
     }

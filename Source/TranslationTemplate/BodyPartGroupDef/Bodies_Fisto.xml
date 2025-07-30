@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: left drill -->
+  <LeftDrill.label>left drill</LeftDrill.label>
+  <!-- EN: drill -->
+  <LeftDrill.labelShort>drill</LeftDrill.labelShort>
+  <!-- EN: Protectron Reactor -->
+  <ProtectronReactor.label>Protectron Reactor</ProtectronReactor.label>
+  <!-- EN: protectronreactor -->
+  <ProtectronReactor.labelShort>protectronreactor</ProtectronReactor.labelShort>
+  <!-- EN: right drill -->
+  <RightDrill.label>right drill</RightDrill.label>
+  <!-- EN: drill -->
+  <RightDrill.labelShort>drill</RightDrill.labelShort>
+</LanguageData>

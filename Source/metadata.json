@@ -2,11 +2,12 @@
   "Continued": true,
   "CanAdd": "0",
   "CanRemove": "2",
-  "PreviewVersion": "1.5",
+  "PreviewVersion": "1.6",
   "Patches": false,
   "Defs": true,
   "Assemblies": true,
   "LinesOfCode": 6505,
   "LinesOfXML": 59527,
-  "CodeBaseSize": 76
+  "CodeBaseSize": 76,
+  "LastXmlCleaning": "2025-07-30T15:08:42.5763897+02:00"
 }

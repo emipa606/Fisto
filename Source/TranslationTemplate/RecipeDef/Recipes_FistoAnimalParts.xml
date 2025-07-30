@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: make enhanced Protectron arm -->
+  <MakeEnhancedProtectronArm.label>make enhanced Protectron arm</MakeEnhancedProtectronArm.label>
+  <!-- EN: Make a enhanced Protectron arm for Fisto. -->
+  <MakeEnhancedProtectronArm.description>Make a enhanced Protectron arm for Fisto.</MakeEnhancedProtectronArm.description>
+  <!-- EN: Making enhanced Protectron arm. -->
+  <MakeEnhancedProtectronArm.jobString>Making enhanced Protectron arm.</MakeEnhancedProtectronArm.jobString>
+  <!-- EN: make enhanced Protectron drill -->
+  <MakeEnhancedProtectronDrill.label>make enhanced Protectron drill</MakeEnhancedProtectronDrill.label>
+  <!-- EN: Make a enhanced Protectron drill for Fisto. -->
+  <MakeEnhancedProtectronDrill.description>Make a enhanced Protectron drill for Fisto.</MakeEnhancedProtectronDrill.description>
+  <!-- EN: Making enhanced protectron drill. -->
+  <MakeEnhancedProtectronDrill.jobString>Making enhanced protectron drill.</MakeEnhancedProtectronDrill.jobString>
+  <!-- EN: make enhanced Protectron hearing sensor -->
+  <MakeEnhancedProtectronEar.label>make enhanced Protectron hearing sensor</MakeEnhancedProtectronEar.label>
+  <!-- EN: Make a enhanced Protectron hearing sensor for Fisto. -->
+  <MakeEnhancedProtectronEar.description>Make a enhanced Protectron hearing sensor for Fisto.</MakeEnhancedProtectronEar.description>
+  <!-- EN: Making enhanced Protectron hearing sensor. -->
+  <MakeEnhancedProtectronEar.jobString>Making enhanced Protectron hearing sensor.</MakeEnhancedProtectronEar.jobString>
+  <!-- EN: make enhanced Protectron sight sensor -->
+  <MakeEnhancedProtectronEye.label>make enhanced Protectron sight sensor</MakeEnhancedProtectronEye.label>
+  <!-- EN: Make a enhanced Protectron sight sensor for Fisto. -->
+  <MakeEnhancedProtectronEye.description>Make a enhanced Protectron sight sensor for Fisto.</MakeEnhancedProtectronEye.description>
+  <!-- EN: Making enhanced Protectron sight sensor. -->
+  <MakeEnhancedProtectronEye.jobString>Making enhanced Protectron sight sensor.</MakeEnhancedProtectronEye.jobString>
+  <!-- EN: make enhanced Protectron fluid reprocessor -->
+  <MakeEnhancedProtectronFluidReprocessor.label>make enhanced Protectron fluid reprocessor</MakeEnhancedProtectronFluidReprocessor.label>
+  <!-- EN: Make a enhanced Protectron fluid reprocessor for Fisto. -->
+  <MakeEnhancedProtectronFluidReprocessor.description>Make a enhanced Protectron fluid reprocessor for Fisto.</MakeEnhancedProtectronFluidReprocessor.description>
+  <!-- EN: Making enhanced Protectron fluid reprocessor. -->
+  <MakeEnhancedProtectronFluidReprocessor.jobString>Making enhanced Protectron fluid reprocessor.</MakeEnhancedProtectronFluidReprocessor.jobString>
+  <!-- EN: make enhanced Protectron leg -->
+  <MakeEnhancedProtectronLeg.label>make enhanced Protectron leg</MakeEnhancedProtectronLeg.label>
+  <!-- EN: Make a enhanced Protectron leg for Fisto. -->
+  <MakeEnhancedProtectronLeg.description>Make a enhanced Protectron leg for Fisto.</MakeEnhancedProtectronLeg.description>
+  <!-- EN: Making enhanced Protectron leg. -->
+  <MakeEnhancedProtectronLeg.jobString>Making enhanced Protectron leg.</MakeEnhancedProtectronLeg.jobString>
+  <!-- EN: make enhanced Protectron reactor -->
+  <MakeEnhancedProtectronReactor.label>make enhanced Protectron reactor</MakeEnhancedProtectronReactor.label>
+  <!-- EN: Make a enhanced Protectron reactor for Fisto. -->
+  <MakeEnhancedProtectronReactor.description>Make a enhanced Protectron reactor for Fisto.</MakeEnhancedProtectronReactor.description>
+  <!-- EN: Making enhanced Protectron reactor. -->
+  <MakeEnhancedProtectronReactor.jobString>Making enhanced Protectron reactor.</MakeEnhancedProtectronReactor.jobString>
+</LanguageData>

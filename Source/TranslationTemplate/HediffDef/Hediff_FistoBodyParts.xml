@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: enhanced Protectron arm -->
+  <EnhancedProtectronArm.label>enhanced Protectron arm</EnhancedProtectronArm.label>
+  <!-- EN: enhanced Protectron arm -->
+  <EnhancedProtectronArm.description>enhanced Protectron arm</EnhancedProtectronArm.description>
+  <!-- EN: enhanced Protectron drill -->
+  <EnhancedProtectronDrill.label>enhanced Protectron drill</EnhancedProtectronDrill.label>
+  <!-- EN: enhanced Protectron drill -->
+  <EnhancedProtectronDrill.description>enhanced Protectron drill</EnhancedProtectronDrill.description>
+  <!-- EN: drill -->
+  <EnhancedProtectronDrill.comps.HediffComp_VerbGiver.tools.drill.label>drill</EnhancedProtectronDrill.comps.HediffComp_VerbGiver.tools.drill.label>
+  <!-- EN: enhanced Protectron hearing sensor -->
+  <EnhancedProtectronEar.label>enhanced Protectron hearing sensor</EnhancedProtectronEar.label>
+  <!-- EN: enhanced Protectron hearing sensor -->
+  <EnhancedProtectronEar.description>enhanced Protectron hearing sensor</EnhancedProtectronEar.description>
+  <!-- EN: enhanced Protectron sight sensor -->
+  <EnhancedProtectronEye.label>enhanced Protectron sight sensor</EnhancedProtectronEye.label>
+  <!-- EN: enhanced Protectron sight sensor -->
+  <EnhancedProtectronEye.description>enhanced Protectron sight sensor</EnhancedProtectronEye.description>
+  <!-- EN: enhanced Protectron fluid reprocessor -->
+  <EnhancedProtectronFluidReprocessor.label>enhanced Protectron fluid reprocessor</EnhancedProtectronFluidReprocessor.label>
+  <!-- EN: enhanced Protectron fluid reprocessor -->
+  <EnhancedProtectronFluidReprocessor.description>enhanced Protectron fluid reprocessor</EnhancedProtectronFluidReprocessor.description>
+  <!-- EN: enhanced Protectron leg -->
+  <EnhancedProtectronLeg.label>enhanced Protectron leg</EnhancedProtectronLeg.label>
+  <!-- EN: enhanced Protectron leg -->
+  <EnhancedProtectronLeg.description>enhanced Protectron leg</EnhancedProtectronLeg.description>
+  <!-- EN: enhanced Protectron reactor -->
+  <EnhancedProtectronReactor.label>enhanced Protectron reactor</EnhancedProtectronReactor.label>
+  <!-- EN: enhanced Protectron reactor -->
+  <EnhancedProtectronReactor.description>enhanced Protectron reactor</EnhancedProtectronReactor.description>
+</LanguageData>
