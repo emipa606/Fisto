@@ -6,8 +6,8 @@
   "Patches": false,
   "Defs": true,
   "Assemblies": true,
-  "LinesOfCode": 6505,
-  "LinesOfXML": 59527,
+  "LinesOfCode": 5483,
+  "LinesOfXML": 59532,
   "CodeBaseSize": 76,
   "LastXmlCleaning": "2025-07-30T15:08:42.5763897+02:00"
 }
