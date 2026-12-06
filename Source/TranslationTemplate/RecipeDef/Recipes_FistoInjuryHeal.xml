@@ -1,81 +1,69 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: cure bite -->
   <CureInjuryBiteMuffalant.label>cure bite</CureInjuryBiteMuffalant.label>
   <!-- EN: Cure bite. -->
   <CureInjuryBiteMuffalant.description>Cure bite.</CureInjuryBiteMuffalant.description>
   <!-- EN: Curing bite. -->
   <CureInjuryBiteMuffalant.jobString>Curing bite.</CureInjuryBiteMuffalant.jobString>
-  
   <!-- EN: cure bruise -->
   <CureInjuryBruiseMuffalant.label>cure bruise</CureInjuryBruiseMuffalant.label>
   <!-- EN: Cure bruise. -->
   <CureInjuryBruiseMuffalant.description>Cure bruise.</CureInjuryBruiseMuffalant.description>
   <!-- EN: Curing bruise. -->
   <CureInjuryBruiseMuffalant.jobString>Curing bruise.</CureInjuryBruiseMuffalant.jobString>
-  
   <!-- EN: cure burn -->
   <CureInjuryBurnMuffalant.label>cure burn</CureInjuryBurnMuffalant.label>
   <!-- EN: Cure burn. -->
   <CureInjuryBurnMuffalant.description>Cure burn.</CureInjuryBurnMuffalant.description>
   <!-- EN: Curing burn. -->
   <CureInjuryBurnMuffalant.jobString>Curing burn.</CureInjuryBurnMuffalant.jobString>
-  
   <!-- EN: cure crack -->
   <CureInjuryCrackMuffalant.label>cure crack</CureInjuryCrackMuffalant.label>
   <!-- EN: Cure crack. -->
   <CureInjuryCrackMuffalant.description>Cure crack.</CureInjuryCrackMuffalant.description>
   <!-- EN: Curing crack. -->
   <CureInjuryCrackMuffalant.jobString>Curing crack.</CureInjuryCrackMuffalant.jobString>
-  
   <!-- EN: cure crush -->
   <CureInjuryCrushMuffalant.label>cure crush</CureInjuryCrushMuffalant.label>
   <!-- EN: Cure crush. -->
   <CureInjuryCrushMuffalant.description>Cure crush.</CureInjuryCrushMuffalant.description>
   <!-- EN: Curing crush. -->
   <CureInjuryCrushMuffalant.jobString>Curing crush.</CureInjuryCrushMuffalant.jobString>
-  
   <!-- EN: cure cut -->
   <CureInjuryCutMuffalant.label>cure cut</CureInjuryCutMuffalant.label>
   <!-- EN: Cure cut. -->
   <CureInjuryCutMuffalant.description>Cure cut.</CureInjuryCutMuffalant.description>
   <!-- EN: Curing cut. -->
   <CureInjuryCutMuffalant.jobString>Curing cut.</CureInjuryCutMuffalant.jobString>
-  
   <!-- EN: cure gunshot -->
   <CureInjuryGunshotMuffalant.label>cure gunshot</CureInjuryGunshotMuffalant.label>
   <!-- EN: Cure gunshot. -->
   <CureInjuryGunshotMuffalant.description>Cure gunshot.</CureInjuryGunshotMuffalant.description>
   <!-- EN: Curing gunshot. -->
   <CureInjuryGunshotMuffalant.jobString>Curing gunshot.</CureInjuryGunshotMuffalant.jobString>
-  
   <!-- EN: cure scratch -->
   <CureInjuryScratchMuffalant.label>cure scratch</CureInjuryScratchMuffalant.label>
   <!-- EN: Cure scratch. -->
   <CureInjuryScratchMuffalant.description>Cure scratch.</CureInjuryScratchMuffalant.description>
   <!-- EN: Curing scratch. -->
   <CureInjuryScratchMuffalant.jobString>Curing scratch.</CureInjuryScratchMuffalant.jobString>
-  
   <!-- EN: cure shredded -->
   <CureInjuryShreddedMuffalant.label>cure shredded</CureInjuryShreddedMuffalant.label>
   <!-- EN: Cure shredded. -->
   <CureInjuryShreddedMuffalant.description>Cure shredded.</CureInjuryShreddedMuffalant.description>
   <!-- EN: Curing shredded. -->
   <CureInjuryShreddedMuffalant.jobString>Curing shredded.</CureInjuryShreddedMuffalant.jobString>
-  
   <!-- EN: cure stab -->
   <CureInjuryStabMuffalant.label>cure stab</CureInjuryStabMuffalant.label>
   <!-- EN: Cure stab. -->
   <CureInjuryStabMuffalant.description>Cure stab.</CureInjuryStabMuffalant.description>
   <!-- EN: Curing stab. -->
   <CureInjuryStabMuffalant.jobString>Curing stab.</CureInjuryStabMuffalant.jobString>
-  
   <!-- EN: cure surgical cut -->
   <CureInjurySurgicalCutMuffalant.label>cure surgical cut</CureInjurySurgicalCutMuffalant.label>
   <!-- EN: Cure surgical cut. -->
   <CureInjurySurgicalCutMuffalant.description>Cure surgical cut.</CureInjurySurgicalCutMuffalant.description>
   <!-- EN: Curing surgical cut. -->
   <CureInjurySurgicalCutMuffalant.jobString>Curing surgical cut.</CureInjurySurgicalCutMuffalant.jobString>
-  
 </LanguageData>

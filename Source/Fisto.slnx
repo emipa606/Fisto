@@ -6,4 +6,51 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="Fisto/Fisto.csproj" />
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/letter.xml" />
+    <File Path="../Languages/English/Keyed/strings.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/JobDefs/">
+    <File Path="../1.7/Defs/JobDefs/Jobs_Fisto.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Misc/FleshTypeDefs/">
+    <File Path="../1.7/Defs/Misc/FleshTypeDefs/FleshTypeFisto.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDef_Misc/">
+    <File Path="../1.7/Defs/ThingDef_Misc/Filth_Fisto.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/RecipeDefs/">
+    <File Path="../1.7/Defs/RecipeDefs/Recipes_FistoAnimalParts.xml" />
+    <File Path="../1.7/Defs/RecipeDefs/Recipes_FistoInjuryHeal.xml" />
+    <File Path="../1.7/Defs/RecipeDefs/Recipes_FistoSurgery.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Bodies/">
+    <File Path="../1.7/Defs/Bodies/Bodies_Fisto.xml" />
+    <File Path="../1.7/Defs/Bodies/BodyParts_Fisto.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/SoundDefs/">
+    <File Path="../1.7/Defs/SoundDefs/Pawn_Fisto.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Storyteller/">
+    <File Path="../1.7/Defs/Storyteller/Incidents_Map_Misc.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Items/">
+    <File Path="../1.7/Defs/ThingDefs_Items/Items_FistolBodyParts.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingCategoryDefs/">
+    <File Path="../1.7/Defs/ThingCategoryDefs/ThingCategories.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Races/">
+    <File Path="../1.7/Defs/ThingDefs_Races/Races_Animal_Fisto.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThoughtDefs/">
+    <File Path="../1.7/Defs/ThoughtDefs/Thoughts_Fisto.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/HediffDefs/">
+    <File Path="../1.7/Defs/HediffDefs/Hediff_fisto.xml" />
+    <File Path="../1.7/Defs/HediffDefs/Hediff_FistoBodyParts.xml" />
+  </Folder>
 </Solution>
